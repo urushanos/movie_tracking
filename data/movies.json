@@ -1,0 +1,452 @@
+[
+  {
+    "title": "Inception",
+    "year": 2010,
+    "genre": ["Action", "Sci-Fi", "Thriller"],
+    "director": "Christopher Nolan",
+    "actors": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"],
+    "plot": "A thief who steals corporate secrets through dream-sharing technology is given a chance at redemption.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg"
+  },
+  {
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["Adventure", "Drama", "Sci-Fi"],
+    "director": "Christopher Nolan",
+    "actors": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
+    "plot": "A team travels through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": ["Action", "Crime", "Drama"],
+    "director": "Christopher Nolan",
+    "actors": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
+    "plot": "Batman must accept one of the greatest psychological and physical tests when the Joker wreaks havoc on Gotham.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": ["Action", "Sci-Fi"],
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "actors": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"],
+    "plot": "A computer hacker learns the shocking truth about his reality and his role in the war against its controllers.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+  },
+  {
+    "title": "Avatar",
+    "year": 2009,
+    "genre": ["Action", "Adventure", "Sci-Fi"],
+    "director": "James Cameron",
+    "actors": ["Sam Worthington", "Zoe Saldana", "Sigourney Weaver"],
+    "plot": "A paraplegic Marine dispatched to Pandora becomes torn between following orders and protecting a new world.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jRXYjXNq0Cs2TcJjLkki24MLp7u.jpg"
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": ["Drama"],
+    "director": "Frank Darabont",
+    "actors": ["Tim Robbins", "Morgan Freeman"],
+    "plot": "Two imprisoned men bond over years, finding solace and redemption through acts of common decency.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+  },
+  {
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": ["Crime", "Drama"],
+    "director": "Quentin Tarantino",
+    "actors": ["John Travolta", "Samuel L. Jackson", "Uma Thurman"],
+    "plot": "The lives of two mob hitmen, a boxer, and others intertwine in tales of violence and redemption.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+  },
+  {
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": ["Drama"],
+    "director": "David Fincher",
+    "actors": ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"],
+    "plot": "An insomniac office worker forms an underground fight club as a form of male bonding.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+  },
+  {
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": ["Crime", "Drama"],
+    "director": "Francis Ford Coppola",
+    "actors": ["Marlon Brando", "Al Pacino", "James Caan"],
+    "plot": "The aging patriarch of an organized crime dynasty transfers control of his empire to his reluctant son.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "genre": ["Crime", "Drama"],
+    "director": "Francis Ford Coppola",
+    "actors": ["Al Pacino", "Robert De Niro", "Robert Duvall"],
+    "plot": "The early life and career of Vito Corleone is portrayed while his son expands the family business.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/amvmeQWheahG3StKwIE1f7jRnkZ.jpg"
+  },
+  {
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": ["Drama", "Romance"],
+    "director": "Robert Zemeckis",
+    "actors": ["Tom Hanks", "Robin Wright", "Gary Sinise"],
+    "plot": "The life story of Forrest Gump, a man with a low IQ who unwittingly influences several historical events.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
+  },
+  {
+    "title": "The Avengers",
+    "year": 2012,
+    "genre": ["Action", "Sci-Fi"],
+    "director": "Joss Whedon",
+    "actors": ["Robert Downey Jr.", "Chris Evans", "Scarlett Johansson"],
+    "plot": "Earth’s mightiest heroes must come together to stop Loki and his alien army from enslaving humanity.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
+  },
+  {
+    "title": "Iron Man",
+    "year": 2008,
+    "genre": ["Action", "Sci-Fi"],
+    "director": "Jon Favreau",
+    "actors": ["Robert Downey Jr.", "Gwyneth Paltrow", "Jeff Bridges"],
+    "plot": "After being held captive, industrialist Tony Stark builds a suit of armor to become Iron Man.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg"
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "genre": ["Action", "Adventure", "Sci-Fi"],
+    "director": "James Gunn",
+    "actors": ["Chris Pratt", "Zoe Saldana", "Dave Bautista"],
+    "plot": "A group of intergalactic criminals must pull together to stop a fanatical warrior.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "genre": ["Action", "Adventure", "Sci-Fi"],
+    "director": "Anthony Russo, Joe Russo",
+    "actors": ["Robert Downey Jr.", "Chris Evans", "Scarlett Johansson"],
+    "plot": "After the devastating events of Infinity War, the Avengers assemble once more to undo Thanos' actions.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+  },
+  {
+    "title": "Black Panther",
+    "year": 2018,
+    "genre": ["Action", "Adventure", "Sci-Fi"],
+    "director": "Ryan Coogler",
+    "actors": ["Chadwick Boseman", "Michael B. Jordan", "Lupita Nyong'o"],
+    "plot": "T'Challa returns to Wakanda to take his rightful place as king but faces a challenger for the throne.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg"
+  },
+  {
+    "title": "Doctor Strange",
+    "year": 2016,
+    "genre": ["Action", "Fantasy", "Sci-Fi"],
+    "director": "Scott Derrickson",
+    "actors": ["Benedict Cumberbatch", "Chiwetel Ejiofor", "Rachel McAdams"],
+    "plot": "A surgeon discovers the mystic arts after a car accident destroys his hands.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4PiiNGXj1KENTmCBHeN6Mskj2Fq.jpg"
+  },
+  {
+    "title": "The Lion King",
+    "year": 1994,
+    "genre": ["Animation", "Adventure", "Drama"],
+    "director": "Roger Allers, Rob Minkoff",
+    "actors": ["Matthew Broderick", "Jeremy Irons", "James Earl Jones"],
+    "plot": "Lion prince Simba flees after his father’s death and must learn to take his place as king.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+  },
+  {
+    "title": "Frozen",
+    "year": 2013,
+    "genre": ["Animation", "Adventure", "Comedy"],
+    "director": "Chris Buck, Jennifer Lee",
+    "actors": ["Idina Menzel", "Kristen Bell", "Jonathan Groff"],
+    "plot": "When Elsa accidentally traps Arendelle in eternal winter, her sister Anna sets out to find her.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg"
+  },
+  {
+    "title": "Inside Out",
+    "year": 2015,
+    "genre": ["Animation", "Adventure", "Comedy"],
+    "director": "Pete Docter",
+    "actors": ["Amy Poehler", "Phyllis Smith", "Mindy Kaling"],
+    "plot": "After young Riley is uprooted from her life, her emotions struggle to guide her through change.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lRHE0vzf3oYJrhbsHXjIkF4Tl5A.jpg"
+  },
+  {
+    "title": "Coco",
+    "year": 2017,
+    "genre": ["Animation", "Adventure", "Family"],
+    "director": "Lee Unkrich",
+    "actors": ["Anthony Gonzalez", "Gael García Bernal", "Benjamin Bratt"],
+    "plot": "Aspiring musician Miguel enters the Land of the Dead to find his great-great-grandfather.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+  },
+  {
+    "title": "Toy Story",
+    "year": 1995,
+    "genre": ["Animation", "Adventure", "Comedy"],
+    "director": "John Lasseter",
+    "actors": ["Tom Hanks", "Tim Allen"],
+    "plot": "A cowboy doll feels threatened when a new space ranger supplants him as top toy in a boy’s room.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+  },
+  {
+    "title": "Titanic",
+    "year": 1997,
+    "genre": ["Drama", "Romance"],
+    "director": "James Cameron",
+    "actors": ["Leonardo DiCaprio", "Kate Winslet"],
+    "plot": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the Titanic.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "title": "The Social Network",
+    "year": 2010,
+    "genre": ["Biography", "Drama"],
+    "director": "David Fincher",
+    "actors": ["Jesse Eisenberg", "Andrew Garfield", "Justin Timberlake"],
+    "plot": "The story of the founders of Facebook and the lawsuits that followed.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
+  },
+  {
+    "title": "Joker",
+    "year": 2019,
+    "genre": ["Crime", "Drama", "Thriller"],
+    "director": "Todd Phillips",
+    "actors": ["Joaquin Phoenix", "Robert De Niro", "Zazie Beetz"],
+    "plot": "In Gotham, Arthur Fleck, a failed comedian, descends into madness and becomes the Joker.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "title": "Parasite",
+    "year": 2019,
+    "genre": ["Comedy", "Drama", "Thriller"],
+    "director": "Bong Joon-ho",
+    "actors": ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
+    "plot": "Greed and class discrimination threaten the relationship between the wealthy and the destitute.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+  },
+  {
+    "title": "Oppenheimer",
+    "year": 2023,
+    "genre": ["Biography", "Drama", "History"],
+    "director": "Christopher Nolan",
+    "actors": ["Cillian Murphy", "Emily Blunt", "Matt Damon"],
+    "plot": "The story of J. Robert Oppenheimer, the scientist behind the atomic bomb.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bAFmcr3uEFNQmK8p6LzKXkkBf0H.jpg"
+  },
+  {
+    "title": "Barbie",
+    "year": 2023,
+    "genre": ["Adventure", "Comedy", "Fantasy"],
+    "director": "Greta Gerwig",
+    "actors": ["Margot Robbie", "Ryan Gosling"],
+    "plot": "Barbie and Ken leave Barbie Land to explore the real world and discover the joys and struggles of life.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg"
+  },
+  {
+    "title": "The Batman",
+    "year": 2022,
+    "genre": ["Action", "Crime", "Drama"],
+    "director": "Matt Reeves",
+    "actors": ["Robert Pattinson", "Zoë Kravitz", "Paul Dano"],
+    "plot": "Batman investigates Gotham’s corruption while pursuing the Riddler, a serial killer targeting the elite.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg"
+  },
+  {
+    "title": "Dune: Part One",
+    "year": 2021,
+    "genre": ["Adventure", "Drama", "Sci-Fi"],
+    "director": "Denis Villeneuve",
+    "actors": ["Timothée Chalamet", "Rebecca Ferguson", "Oscar Isaac"],
+    "plot": "Paul Atreides must travel to the most dangerous planet in the universe to ensure his family's future.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "genre": ["Action", "Adventure", "Fantasy"],
+    "director": "Jon Watts",
+    "actors": ["Tom Holland", "Zendaya", "Benedict Cumberbatch"],
+    "plot": "Spider-Man seeks help from Doctor Strange to restore his secret identity, unleashing multiversal chaos.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genre": ["Action", "Adventure", "Comedy"],
+    "director": "Daniel Kwan, Daniel Scheinert",
+    "actors": ["Michelle Yeoh", "Ke Huy Quan", "Stephanie Hsu"],
+    "plot": "An aging Chinese immigrant is swept up in an insane multiverse adventure to save existence.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg"
+  },
+  {
+    "title": "Whiplash",
+    "year": 2014,
+    "genre": ["Drama", "Music"],
+    "director": "Damien Chazelle",
+    "actors": ["Miles Teller", "J.K. Simmons"],
+    "plot": "A young drummer enrolls in a music conservatory where his teacher pushes him beyond limits.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oPxnRhyAIzJKGUEdSiwTJQBa4dP.jpg"
+  },
+  {
+    "title": "La La Land",
+    "year": 2016,
+    "genre": ["Comedy", "Drama", "Music"],
+    "director": "Damien Chazelle",
+    "actors": ["Ryan Gosling", "Emma Stone"],
+    "plot": "A jazz musician and an aspiring actress fall in love but struggle to balance love and ambition.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg"
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "genre": ["Biography", "Comedy", "Crime"],
+    "director": "Martin Scorsese",
+    "actors": ["Leonardo DiCaprio", "Jonah Hill", "Margot Robbie"],
+    "plot": "The story of Jordan Belfort’s rise and fall as a corrupt Wall Street stockbroker.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sOxr33wnRuKazR9ClHek73T8qnK.jpg"
+  },
+  {
+    "title": "The Prestige",
+    "year": 2006,
+    "genre": ["Drama", "Mystery", "Sci-Fi"],
+    "director": "Christopher Nolan",
+    "actors": ["Christian Bale", "Hugh Jackman", "Scarlett Johansson"],
+    "plot": "Two rival magicians engage in a deadly competition to create the ultimate illusion.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5MXyQfz8xUP3dIFPTubhTsbFY6N.jpg"
+  },
+  {
+    "title": "Shutter Island",
+    "year": 2010,
+    "genre": ["Mystery", "Thriller"],
+    "director": "Martin Scorsese",
+    "actors": ["Leonardo DiCaprio", "Mark Ruffalo"],
+    "plot": "A U.S. Marshal investigates the disappearance of a patient from a hospital for the criminally insane.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kve20tXwUZpu4GUX8l6X7Z4jmL6.jpg"
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "genre": ["Crime", "Drama", "Thriller"],
+    "director": "Jonathan Demme",
+    "actors": ["Jodie Foster", "Anthony Hopkins"],
+    "plot": "A young FBI cadet seeks help from an imprisoned cannibal to catch another serial killer.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+  },
+  {
+    "title": "Se7en",
+    "year": 1995,
+    "genre": ["Crime", "Drama", "Mystery"],
+    "director": "David Fincher",
+    "actors": ["Brad Pitt", "Morgan Freeman"],
+    "plot": "Two detectives hunt a serial killer who uses the seven deadly sins as his motives.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6yoghtyTpznpBik8EngEmJskVUO.jpg"
+  },
+  {
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": ["Action", "Adventure", "Drama"],
+    "director": "Ridley Scott",
+    "actors": ["Russell Crowe", "Joaquin Phoenix"],
+    "plot": "A betrayed Roman general seeks revenge against the corrupt emperor who murdered his family.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg"
+  },
+  {
+    "title": "The Departed",
+    "year": 2006,
+    "genre": ["Crime", "Drama", "Thriller"],
+    "director": "Martin Scorsese",
+    "actors": ["Leonardo DiCaprio", "Matt Damon", "Jack Nicholson"],
+    "plot": "An undercover cop and a mole in the police try to identify each other in Boston's Irish mob.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jyAgiqVSx5fl0NNj7WoGGKweXrL.jpg"
+  },
+  {
+    "title": "The Truman Show",
+    "year": 1998,
+    "genre": ["Comedy", "Drama"],
+    "director": "Peter Weir",
+    "actors": ["Jim Carrey", "Laura Linney"],
+    "plot": "An insurance salesman discovers his entire life is actually a reality TV show.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xfTqYb8K1T0F8hIGM4Ck3t5XD7i.jpg"
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genre": ["Adventure", "Comedy", "Crime"],
+    "director": "Wes Anderson",
+    "actors": ["Ralph Fiennes", "Tony Revolori", "Saoirse Ronan"],
+    "plot": "The adventures of a legendary concierge and his lobby boy at a famous European hotel.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nX5XotM9yprCKarRH4fzOq1VM1J.jpg"
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genre": ["Action", "Adventure", "Sci-Fi"],
+    "director": "George Miller",
+    "actors": ["Tom Hardy", "Charlize Theron"],
+    "plot": "In a post-apocalyptic wasteland, Max helps a rebellious woman flee a tyrant’s control.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg"
+  },
+  {
+    "title": "The Revenant",
+    "year": 2015,
+    "genre": ["Action", "Adventure", "Drama"],
+    "director": "Alejandro G. Iñárritu",
+    "actors": ["Leonardo DiCaprio", "Tom Hardy"],
+    "plot": "A frontiersman fights for survival after being mauled by a bear and left for dead.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oXUWEc5i3wYyFnL1Ycu8ppxxPvs.jpg"
+  },
+  {
+    "title": "Django Unchained",
+    "year": 2012,
+    "genre": ["Drama", "Western"],
+    "director": "Quentin Tarantino",
+    "actors": ["Jamie Foxx", "Christoph Waltz", "Leonardo DiCaprio"],
+    "plot": "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a plantation owner.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+  },
+  {
+    "title": "The Irishman",
+    "year": 2019,
+    "genre": ["Biography", "Crime", "Drama"],
+    "director": "Martin Scorsese",
+    "actors": ["Robert De Niro", "Al Pacino", "Joe Pesci"],
+    "plot": "Hitman Frank Sheeran looks back on his involvement with the mob and Jimmy Hoffa.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/w5CorZK9OXyLhY9Zhv8YzM1r4Y2.jpg"
+  },
+  {
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "genre": ["Adventure", "Drama", "War"],
+    "director": "Quentin Tarantino",
+    "actors": ["Brad Pitt", "Christoph Waltz", "Diane Kruger"],
+    "plot": "In Nazi-occupied France, a group of Jewish soldiers plan to assassinate Nazi leaders.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ai0LXkzVM3hMjDhvFdKMUemoBe.jpg"
+  },
+  {
+    "title": "The Pianist",
+    "year": 2002,
+    "genre": ["Biography", "Drama", "War"],
+    "director": "Roman Polanski",
+    "actors": ["Adrien Brody", "Thomas Kretschmann"],
+    "plot": "A Polish Jewish musician struggles to survive the destruction of the Warsaw ghetto during World War II.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
+  },
+  {
+    "title": "The Green Mile",
+    "year": 1999,
+    "genre": ["Crime", "Drama", "Fantasy"],
+    "director": "Frank Darabont",
+    "actors": ["Tom Hanks", "Michael Clarke Duncan"],
+    "plot": "A death row guard encounters a gentle giant with a mysterious supernatural gift.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/velWPhVMQeQKcxggNEU8YmIo52R.jpg"
+  }
+]
