@@ -2,6 +2,38 @@
     margin: 0;
     padding: 0;
     font-family:Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.site-header{
+  position:fixed;
+  top:0;
+  left: 0;
+  right: 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#6dd3ff;
+  padding:12px 18px;
+
+  box-shadow:0 8px 30px rgba(2,6,23,0.6);
+  z-index:50;
+}
+.brand h1{
+  margin:0;
+  margin-left: 8px;
+  font-size:30px;
+  color: #fff;
+}
+
+.red{
+  color:#1f2937;
+}
+
+.brand .tag{
+  color:#1f2937;
+  font-size:12px;
+  margin-left:10px
 }
 
 body{
@@ -9,8 +41,7 @@ body{
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    background: linear-gradient(to right, rgb(93, 93, 105), rgb(36, 36, 53));
-    background-color: rgb(51, 51, 51);
+    background:#0f1724;
 }
 
 box{
@@ -21,7 +52,8 @@ box{
     padding:30px;
     width: 100%;
     max-width: 400px;
-    background-color: white;
+    background-color: #1f2937;
+    color: #fff;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     display: none;
@@ -39,8 +71,8 @@ h2{
 
 input{
     width: 100%;
-    padding: 12px 0 12px 12px;
-    background: lightgrey;
+    padding: 12px;
+    background:#fff;
     border-radius: 6px;
 
     border: none;
@@ -51,13 +83,13 @@ input{
 button{
     width: 100%;
     padding: 12px;
-    background-color: rgb(113, 113, 192);
+    background:#6dd3ff;
     border-radius: 6px;
     border: none;
 
     cursor: pointer;
     font-size: 1em;
-    color: white;
+    color: #1f2937;
     font-weight: 500;
     margin-bottom: 20px;
 
@@ -65,7 +97,7 @@ button{
 }
 
 button:hover{
-    background: rgb(107, 91, 170);
+    background: #4b86ba;
 }
 
 p{
@@ -76,11 +108,10 @@ p{
 
 p a{
     text-decoration: none;
-    color: rgb(113, 113, 192);
+    color:#6dd3ff;
 }
 
 p a:hover{
-    color: rgb(107, 91, 170);
     text-decoration: underline;
 }
 

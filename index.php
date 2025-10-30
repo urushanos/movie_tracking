@@ -24,10 +24,18 @@ function isActiveForm($formName, $activeForm) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/login-styles.css">
-    <script src="js/script.js"></script>
+    <script src="script.js"></script>
     <title>RED EYE</title>
 </head>
 <body>
+    
+      <header class="site-header">
+    <div class="brand">
+      <h1> <span class="red">RED</span> EYE</h1>
+      <span class="tag">track • discover • organize</span>
+    </div>
+    </header>
+
     <div class="box">
 
         <div class="form-elem <?= isActiveForm('register', $activeForm); ?>" id="register-form">
